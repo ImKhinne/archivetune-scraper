@@ -1,0 +1,41 @@
+{
+  "name": "archivetune-scraper",
+  "version": "1.0.0",
+  "description": "Low-dependency Node.js scraper for YouTube Music, reverse-engineered from ArchiveTune 16.1.0.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "archivetune",
+    "youtube-music",
+    "innertube",
+    "scraper",
+    "stream",
+    "lyrics",
+    "lrclib",
+    "kugou"
+  ],
+  "author": "ImKhinne",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ImKhinne/archivetune-scraper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ImKhinne/archivetune-scraper/issues"
+  },
+  "homepage": "https://github.com/ImKhinne/archivetune-scraper#readme"
+}
